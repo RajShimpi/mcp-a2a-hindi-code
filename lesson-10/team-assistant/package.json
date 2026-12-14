@@ -1,0 +1,19 @@
+{
+  "name": "team-assistant",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "ship": "node build/ship.js",
+    "report": "node build/report.js",
+    "auto": "node build/auto.js"
+  },
+  "dependencies": {
+    "@a2a-js/sdk": "^1.3.0",
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
