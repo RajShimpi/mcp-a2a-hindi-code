@@ -1,0 +1,25 @@
+{
+  "name": "team-assistant",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "ship": "node build/ship.js",
+    "report": "node build/report.js",
+    "auto": "node build/auto.js",
+    "guard-test": "node build/guard-test.js",
+    "standup": "node build/standup.js",
+    "forge": "node build/forge.js",
+    "host": "node build/host.js",
+    "bot": "node build/bot.js",
+    "tasks": "node build/tasks.js"
+  },
+  "dependencies": {
+    "@a2a-js/sdk": "^1.3.0",
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
